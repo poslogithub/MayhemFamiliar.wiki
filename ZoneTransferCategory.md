@@ -8,6 +8,7 @@
 - Mill
 - Sacrifice
 - Surveil
+- Warp
   - そのままなので省略
 - CastSpell
   - 手札等から唱えてスタックに移動すること
