@@ -1,19 +1,15 @@
 どこからどこへの移動かは、Categoryによって定まらない。<br />
 例えばCastSpellは手札だけでなく追放領域や墓地からという場合がある。<br />
 
+- CastSpell
+  - 手札等から唱えてスタックに移動すること
+- Conjure
+  - 創出（アルケミー限定）
 - Destroy
 - Discard
 - Draw
 - Exile
 - Mill
-- Sacrifice
-- Surveil
-- Warp
-  - そのままなので省略
-- CastSpell
-  - 手札等から唱えてスタックに移動すること
-- Conjure
-  - 創出（アルケミー限定）
 - Nil
   - スタック上の呪文や能力が解決されずにスタックを離れて墓地に行くこと？
 - PlayLand
@@ -24,9 +20,12 @@
   - スタック上のパーマネント呪文が解決されて戦場に出ること
 - Return
   - 墓地から戦場に戻すこと？
-- SBA_Damege
+- SBA_Damage
 - SBA_Deathtouch
 - SBA_ZeroLoyalty
 - SBA_ZeroToughness
 - SBA_UnattachedAura
   - 状況起因処理によって墓地に移動すること
+- Sacrifice
+- Surveil
+- Warp
